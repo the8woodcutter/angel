@@ -1,0 +1,7 @@
+[angel]
+jid = angel@example.com
+password = b0TPA55W0rD
+autojoin = room1@muc.example.com room2@muc.example.com room3@muc.example.com
+nick = angel-from-underworld
+youtube_links = www.youtube.com m.youtube.com
+invidious_instances = invidious.kalli.st
